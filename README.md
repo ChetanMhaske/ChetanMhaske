@@ -10,7 +10,7 @@ I enjoy working on projects where I can handle both the frontend and backend, co
 
 ## Experience
 
-Currently working as a **Full Stack Developer Intern**, where I work on web applications, backend services, REST APIs, databases, debugging, testing
+Currently working as a **Full Stack Developer Intern** at Leaplooms Technologies LLP, where I work on web applications, backend services, REST APIs, databases, debugging, testing
 
 ## Connect
 
